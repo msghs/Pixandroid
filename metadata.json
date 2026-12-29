@@ -1,0 +1,5 @@
+{
+  "name": "PixelPaint X",
+  "description": "Pixel-art editor inspired by ibisPaint X with layers, 28 blend modes, pixel-perfect brushes, dither gradients, magic wand, curves, mirror symmetry, filters, and animation timeline.",
+  "requestFramePermissions": []
+}

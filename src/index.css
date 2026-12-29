@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Minecraftia";
+  src: url("/Minecraftia-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --px-bg: #1f2129;
+  --px-surface: #303642;
+  --px-hover: #3d4557;
+  --px-line: #4a5266;
+  --px-accent: #4a8cf2;
+  --px-pill: rgba(92, 92, 92, 0.96);
+  --px-layer-card: rgba(84, 84, 84, 0.98);
+  --px-right-strip: rgba(20, 20, 20, 0.94);
+  --px-bottom: #696969;
+  --px-menubar: rgba(28, 28, 33, 0.92);
+  --px-canvas-bg: #b5b5b5;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: "Minecraftia", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  background-color: var(--px-canvas-bg);
+  color: #f3f4f6;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.px-btn {
+  background-color: var(--px-surface);
+  border: 1px solid var(--px-line);
+  border-radius: 8px;
+  color: #f3f4f6;
+  transition: background-color 100ms ease, border-color 100ms ease;
+}
+
+.px-btn:hover:not(:disabled) {
+  background-color: var(--px-hover);
+}
+
+.px-btn:active:not(:disabled),
+.px-btn-active {
+  background-color: #2f5aa0;
+  border-color: var(--px-accent);
+}
+
+.px-btn:disabled {
+  background-color: var(--px-bg);
+  border-color: var(--px-surface);
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.px-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.px-scroll::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+
+.px-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 3px;
+}
+
+.px-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+input[type="range"].px-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #1f2129;
+  border: 1px solid #4a5266;
+  outline: none;
+}
+
+input[type="range"].px-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #4a8cf2;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+}
+
+input[type="range"].px-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #4a8cf2;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+}
+
+.checker-light {
+  background-color: #e5e7eb;
+  background-image:
+    linear-gradient(45deg, #cbd5e1 25%, transparent 25%),
+    linear-gradient(-45deg, #cbd5e1 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #cbd5e1 75%),
+    linear-gradient(-45deg, transparent 75%, #cbd5e1 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.checker-dark {
+  background-color: #374151;
+  background-image:
+    linear-gradient(45deg, #1f2937 25%, transparent 25%),
+    linear-gradient(-45deg, #1f2937 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1f2937 75%),
+    linear-gradient(-45deg, transparent 75%, #1f2937 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
